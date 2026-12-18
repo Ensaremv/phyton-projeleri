@@ -1,0 +1,7 @@
+dersler = ["Mat1", "Fizik1", "Lineer Cebir", "Python"]
+notlar = [45, 72, 68, 90]
+
+print("Dersler:", dersler)
+print("Notlar:", notlar)
+print("Toplam ders sayısı:", len(dersler))
+print("dersler değişkeninin tipi:", type(dersler))
