@@ -1,0 +1,14 @@
+yapilacaklar = ["Raporu yaz", "Kodları GitHub'a yükle", "Sınava çalış", "Alışveriş yap"]
+print("Liste:", yapilacaklar)
+
+hedef = "Alışveriş yap"
+if hedef in yapilacaklar:
+    yapilacaklar.remove(hedef)
+    print(f"'{hedef}' listeden silindi.")
+
+silinen = yapilacaklar.pop(0)
+print(f"İlk görev tamamlandı ve silindi: '{silinen}'")
+print("Güncel liste:", yapilacaklar)
+
+yapilacaklar.clear()
+print("clear() sonrası liste:", yapilacaklar)
