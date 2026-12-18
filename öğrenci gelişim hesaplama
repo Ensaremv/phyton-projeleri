@@ -1,0 +1,37 @@
+dersler = ["Mat1", "Fizik1", "Lineer Cebir", "Python"]
+notlar = []
+harf_notlari = []
+
+print("--- Dönem Not Girişi ---")
+for ders in dersler:
+  while True:
+    giris = int(input(f"{ders} notunu girin (0-100): "))
+    if 0 <= giris <= 100:
+      notlar.append(giris)
+      break
+    print("Hata: Lütfen 0 ile 100 arasında bir değer girin!")
+
+for n in notlar:
+  if n >= 85:
+    harf_notlari.append("AA")
+  elif n >= 70:
+    harf_notlari.append("BB")
+  elif n >= 55:
+    harf_notlari.append("CC")
+  elif n >= 40:
+    harf_notlari.append("DD")
+  else:
+    harf_notlari.append("FF")
+
+print("\n--- Detaylı Karne ---")
+for i in range(len(dersler)):
+  print(f"{dersler[i]:<15} | Not: {notlar[i]:<3} | Harf: {harf_notlari[i]}")
+
+ortalama = sum(notlar) / len(notlar)
+en_yuksek_indeks = notlar.index(max(notlar))
+en_dusuk_indeks = notlar.index(min(notlar))
+
+print(f"\nGenel Ortalama : {ortalama:.2f}")
+print(f"En Başarılı    : {dersler[en_yuksek_indeks]} ({max(notlar)})")
+print(f"En Zayıf       : {dersler[en_dusuk_indeks]} ({min(notlar)})")
+print(f"Kalan Dersler  : {harf_notlari.count('FF')}")
