@@ -1,0 +1,33 @@
+yapilacaklar = ["Raporu yaz", "Sunum hazırla"]
+tamamlananlar = []
+
+while True:
+  print("\n1- Görev Ekle | 2- Acil Görev Ekle | 3- Görev Tamamla | 4- Listele | 5- Çıkış")
+  secim = input("İşlem: ")
+
+  if secim == "1":
+    gorev = input("Yeni görev: ")
+    yapilacaklar.append(gorev)
+  elif secim == "2":
+    gorev = input("Acil görev (en başa eklenir): ")
+    yapilacaklar.insert(0, gorev)
+  elif secim == "3":
+    if not yapilacaklar:
+      print("Tamamlanacak görev yok.")
+      continue
+    for i, g in enumerate(yapilacaklar):
+      print(f"{i}: {g}")
+    no = int(input("Tamamlanan görev numarası: "))
+    if 0 <= no < len(yapilacaklar):
+      biten = yapilacaklar.pop(no)
+      tamamlananlar.append(biten)
+      print(f"'{biten}' tamamlandı olarak işaretlendi.")
+    else:
+      print("Geçersiz numara.")
+  elif secim == "4":
+    print("\n--- Yapılacaklar ---")
+    print(yapilacaklar)
+    print("--- Tamamlananlar ---")
+    print(tamamlananlar)
+  elif secim == "5":
+    break
