@@ -1,0 +1,6 @@
+# 1'den 10'a kadar olan sayıların karelerini listeye ekler
+sayilar = list(range(1, 11))
+kareler = [x**2 for x in sayilar]
+
+print("Sayılar:", sayilar)
+print("Kareler:", kareler)
