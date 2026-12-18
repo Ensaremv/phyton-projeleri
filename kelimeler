@@ -1,0 +1,27 @@
+metin = (
+    "Python ile veri analizi ve algoritma geliştirmek bilgisayar mühendisliği"
+    " için oldukça keyiflidir"
+)
+kelimeler = metin.lower().split()
+
+en_uzun = kelimeler[0]
+en_kisa = kelimeler[0]
+uzun_kelimeler = []
+
+for k in kelimeler:
+  if len(k) > len(en_uzun):
+    en_uzun = k
+  if len(k) < len(en_kisa):
+    en_kisa = k
+  if len(k) >= 7:
+    uzun_kelimeler.append(k)
+
+# Ters sıralama (son kelimeden ilk kelimeye)
+ters_kelimeler = kelimeler.copy()
+ters_kelimeler.reverse()
+
+print(f"Toplam Kelime Sayısı : {len(kelimeler)}")
+print(f"En Uzun Kelime       : '{en_uzun}' ({len(en_uzun)} harf)")
+print(f"En Kısa Kelime       : '{en_kisa}' ({len(en_kisa)} harf)")
+print(f"7+ Harfli Kelimeler  : {uzun_kelimeler}")
+print(f"Ters Cümle           : {' '.join(ters_kelimeler)}")
