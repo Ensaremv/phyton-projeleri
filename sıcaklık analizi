@@ -1,0 +1,29 @@
+gunler = ["Pzt", "Sal", "Çar", "Per", "Cum", "Cmt", "Paz"]
+sicakliklar = [12, 15, 22, 19, 10, 8, 14]
+
+ortalama = sum(sicakliklar) / len(sicakliklar)
+sicak_gunler = []
+soguk_gunler = []
+
+for i in range(len(gunler)):
+  if sicakliklar[i] >= ortalama:
+    sicak_gunler.append(gunler[i])
+  else:
+    soguk_gunler.append(gunler[i])
+
+# Ardışık günler arasındaki en büyük sıcaklık değişimini bulma
+farklar = []
+for i in range(len(sicakliklar) - 1):
+  fark = abs(sicakliklar[i + 1] - sicakliklar[i])
+  farklar.append(fark)
+
+max_fark = max(farklar)
+max_fark_idx = farklar.index(max_fark)
+
+print(f"Haftalık Ortalama  : {ortalama:.1f} °C")
+print(f"Ortalama Üstü Günler: {sicak_gunler}")
+print(f"Ortalama Altı Günler: {soguk_gunler}")
+print(
+    f"En Sert Değişim    : {gunler[max_fark_idx]} -> {gunler[max_fark_idx+1]}"
+    f" ({max_fark} °C fark)"
+)
