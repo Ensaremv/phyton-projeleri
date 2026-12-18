@@ -1,0 +1,18 @@
+aylar = [
+    "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
+    "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"
+]
+
+ilkbahar = aylar[2:5]       # 2, 3, 4. indeksler (5 dahil değil)
+yaz = aylar[5:8]
+ilk_alti_ay = aylar[:6]     # Baştan 6. indekse kadar
+son_uc_ay = aylar[-3:]      # Sondan son 3 eleman
+ikiserli = aylar[::2]       # 2'şer atlayarak
+tersten = aylar[::-1]       # Listeyi tersten yazdırma
+
+print("İlkbahar:", ilkbahar)
+print("Yaz:", yaz)
+print("İlk 6 ay:", ilk_alti_ay)
+print("Son 3 ay:", son_uc_ay)
+print("İkişer atlayarak:", ikiserli)
+print("Tersten:", tersten)
