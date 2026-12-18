@@ -1,0 +1,13 @@
+adimlar = [4500, 8200, 6100, 10300, 7400, 9800, 5200]
+
+gun_sayisi = len(adimlar)
+toplam_adim = sum(adimlar)
+en_az = min(adimlar)
+en_cok = max(adimlar)
+ortalama = toplam_adim / gun_sayisi
+
+print(f"Ölçülen gün sayısı : {gun_sayisi}")
+print(f"Toplam adım        : {toplam_adim}")
+print(f"En az adım         : {en_az}")
+print(f"En çok adım        : {en_cok}")
+print(f"Günlük ortalama    : {ortalama:.1f}")
