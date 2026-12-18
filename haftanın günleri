@@ -1,0 +1,11 @@
+gunler = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+
+print("İlk gün (pozitif indeks 0):", gunler[0])
+print("Üçüncü gün (pozitif indeks 2):", gunler[2])
+print("Son gün (negatif indeks -1):", gunler[-1])
+print("Sondan ikinci gün (-2):", gunler[-2])
+
+try:
+    print(gunler[10])
+except IndexError:
+    print("Hata: 10. indeks yok! Liste sadece 0 ile 6 arasında indekslere sahip.")
