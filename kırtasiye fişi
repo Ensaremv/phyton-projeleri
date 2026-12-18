@@ -1,0 +1,19 @@
+urunler = ["Defter", "Kalem", "Silgi", "Çanta", "Hesap Makinesi"]
+fiyatlar = [45, 15, 10, 450, 320]
+
+print("--- Kırtasiye Fişi (enumerate ile) ---")
+toplam = 0
+for i, urun in enumerate(urunler, start=1):
+    print(f"{i}. {urun:<16} : {fiyatlar[i-1]} TL")
+
+for i in range(len(fiyatlar)):
+    toplam += fiyatlar[i]
+
+print(f"Toplam Tutar       : {toplam} TL")
+
+pahali_urunler = []
+for i in range(len(urunler)):
+    if fiyatlar[i] > 50:
+        pahali_urunler.append(urunler[i])
+
+print("50 TL üstü ürünler :", pahali_urunler)
