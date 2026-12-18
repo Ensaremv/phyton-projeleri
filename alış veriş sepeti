@@ -1,0 +1,41 @@
+urunler = []
+fiyatlar = []
+
+while True:
+  print("\n1- Ürün Ekle | 2- Ürün Sil | 3- Sepeti Göster | 4- Çıkış")
+  secim = input("Seçiminiz: ")
+
+  if secim == "1":
+    ad = input("Ürün adı: ").strip().title()
+    fiyat = float(input(f"{ad} fiyatı (TL): "))
+    urunler.append(ad)
+    fiyatlar.append(fiyat)
+    print(f"'{ad}' sepete eklendi.")
+
+  elif secim == "2":
+    if not urunler:
+      print("Sepet zaten boş!")
+      continue
+    silinecek = input("Silinecek ürün adı: ").strip().title()
+    if silinecek in urunler:
+      idx = urunler.index(silinecek)
+      urunler.pop(idx)
+      fiyatlar.pop(idx)
+      print(f"'{silinecek}' sepetten çıkarıldı.")
+    else:
+      print("Bu ürün sepette bulunamadı.")
+
+  elif secim == "3":
+    if not urunler:
+      print("Sepetiniz boş.")
+    else:
+      print("\n--- Sepetiniz ---")
+      for i in range(len(urunler)):
+        print(f"{i+1}. {urunler[i]:<15} : {fiyatlar[i]:.2f} TL")
+      print(f"Toplam Tutar: {sum(fiyatlar):.2f} TL")
+
+  elif secim == "4":
+    print("Alışveriş sonlandırıldı. İyi günler!")
+    break
+  else:
+    print("Geçersiz seçim, tekrar deneyin.")
