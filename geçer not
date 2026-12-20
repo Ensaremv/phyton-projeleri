@@ -1,0 +1,10 @@
+ham_notlar = [45, 70, 85, 30, 92, 55]
+
+# Koşul sağlayanları ayıkla (filtreleme)
+gecen_notlar = [n for n in ham_notlar if n >= 50]
+
+# Notları 100'lük sistemden harf karşılığına çevir (dönüştürme)
+etiketler = ["Başarılı" if n >= 70 else "Orta" for n in gecen_notlar]
+
+print("Geçenler:", gecen_notlar)
+print("Etiketler:", etiketler)
