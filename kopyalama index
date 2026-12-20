@@ -1,0 +1,12 @@
+import copy
+
+orijinal = [[1, 2], [3, 4]]
+sig_kopya = orijinal.copy()
+derin_kopya = copy.deepcopy(orijinal)
+
+sig_kopya[0].append(99)
+derin_kopya[1].append(77)
+
+print("Orijinal:", orijinal)
+print("Sığ kopya:", sig_kopya)
+print("Derin kopya:", derin_kopya)
