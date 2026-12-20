@@ -1,0 +1,10 @@
+kelimeler = ["kod", "algoritma", "veri", "liste", "fonksiyon"]
+
+# Harf sayısına göre sırala
+uzunluga_gore = sorted(kelimeler, key=len)
+
+# Son karaktere göre sırala
+son_harfe_gore = sorted(kelimeler, key=lambda kelime: kelime[-1])
+
+print("Uzunluğa göre:", uzunluga_gore)
+print("Son harfe göre:", son_harfe_gore)
