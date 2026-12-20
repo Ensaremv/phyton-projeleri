@@ -1,0 +1,11 @@
+matris = [
+    [10, 20],
+    [30, 40, 50],
+    [60]
+]
+
+duz_liste = [eleman for satir in matris for eleman in satir]
+
+print("Matris:", matris)
+print("Düz liste:", duz_liste)
+print("Genel toplam:", sum(duz_liste))
