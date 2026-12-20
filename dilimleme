@@ -1,0 +1,7 @@
+sayilar = [0, 10, 20, 30, 40, 50, 60, 70]
+
+print("İlk 4:", sayilar[:4])
+print("Ortası:", sayilar[2:6])
+print("İkişer adımla:", sayilar[::2])
+print("Ters:", sayilar[::-1])
+print("Ters (aralıklı):", sayilar[6:1:-2])
