@@ -1,0 +1,11 @@
+alisveris_listesi = []
+
+alisveris_listesi.append("Süt")
+alisveris_listesi.append("Ekmek")
+alisveris_listesi.append("Yumurta")
+
+print("Toplam ürün:", len(alisveris_listesi))
+print("İlk ürün:", alisveris_listesi[0])
+
+for urun in alisveris_listesi:
+    print("-", urun)
